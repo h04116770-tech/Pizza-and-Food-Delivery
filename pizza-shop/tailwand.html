@@ -1,0 +1,556 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <style>
+    .picture-1 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(78eaae5196aff0bbb0c742377c8372e51063feb1.jpg);
+      background-position: center;
+      background-size: cover;
+    }
+    .picture-2 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(cc76acaf7eb6c19d1f093992afbf09b2119fb854.jpg);
+      background-position: center;
+      background-size: cover;
+    }
+    .picture-3 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(ecb4e972ca0fb099dbe3402a8ba0fc6f825145b6.jpg);
+      background-position: center;
+      background-size: cover;
+    }
+    .picture-4 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(7380f5c697c38a3e3e58ee3330fcaf6ee99af4dd.jpg);
+      background-position: center;
+      background-size: cover;
+    }
+    .picture-5 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(2269dc13c7cdc1b7e79e17be3ef396a2870516a6.jpg);
+      background-position: center;
+      background-size: cover;
+    }
+    .picture-6 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(533f7d187f60c1b0887ac9d04d5b8715f107f04f.jpg);
+      background-position: center;
+      background-size: cover;
+    }
+    .picture-7 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(ea1f2244c94cd3786987c072c8c46a338d19244f.jpg);
+      background-position: center;
+      background-size: cover;
+    }
+    .pizza1 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(8b5edd82f63e97bf6172479f7e201cc2f93d8923.png);
+      background-position: center;
+      background-size: 112%;
+    }
+    .pizza2 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(a9484a92100e24eab573b388ce51f15d3790105f.png);
+      background-position: center;
+      background-size: 121%;
+    }
+    .pizza3 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(7dba29fc940fa462d63aafc07dcb213fa407b624.png);
+      background-position: center;
+      background-size: cover;
+    }
+    .information-picture {
+      background: linear-gradient(rgba(0, 0, 0, 0.408),rgba(0, 0, 0, 0.518)), url(78eaae5196aff0bbb0c742377c8372e51063feb1.jpg);
+      background-position: center;
+      background-size: cover;
+    }
+    .first-image {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(691d72a9f0112f3371a21838d441c8b3e335c2c4.jpg);
+      background-position: center;
+      background-size: cover;
+    }
+    .activ1 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(./peperoni.png);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+    .activ2 {
+      background: linear-gradient(rgba(0, 0, 0, 0.419),rgba(0, 0, 0, 0.551)), url(./peperonni2.png);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+    .basket-img {
+      width: 35px;
+      height: 35px;
+      background-image: url(./shopping.png);
+      background-size: cover;
+      background-position: center;
+    }
+    .bg-change {
+      background: linear-gradient(90deg,rgb(0, 0, 0),rgb(16, 6, 99));
+    }
+    body {
+      background: linear-gradient(90deg,rgb(92, 17, 14),rgb(64, 17, 10));
+    }
+    .like {
+      width: 25px;
+      height: 25px;
+      background-image: url(./love.png);
+      background-size: cover;
+      background-position: center;
+    }
+    .like2 {
+      width: 25px;
+      height: 25px;
+      background-image: url(./love.png);
+      background-size: cover;
+      background-position: center;
+    }
+    .like3 {
+      width: 25px;
+      height: 25px;
+      background-image: url(./love.png);
+      background-size: cover;
+      background-position: center;
+    }
+    .like4 {
+      width: 25px;
+      height: 25px;
+      background-image: url(./love.png);
+      background-size: cover;
+      background-position: center;
+    }
+    .like5 {
+      width: 25px;
+      height: 25px;
+      background-image: url(./love.png);
+      background-size: cover;
+      background-position: center;
+    }
+    .like6 {
+      width: 25px;
+      height: 25px;
+      background-image: url(./love.png);
+      background-size: cover;
+      background-position: center;
+    }
+    .like7 {
+      width: 25px;
+      height: 25px;
+      background-image: url(./love.png);
+      background-size: cover;
+      background-position: center;
+    }
+    .like8 {
+      width: 25px;
+      height: 25px;
+      background-image: url(./love.png);
+      background-size: cover;
+      background-position: center;
+    }
+    .like-change {
+      width: 25px;
+      height: 25px;
+      background-image: url(./heart.png);
+      background-size: cover;
+      background-position: center;
+    }
+    .img {
+      width: 30px;
+      height: 30px;
+      background: url(./sun.png);
+      background-position: center;
+      background-size: cover;
+    }
+    .img-activ {
+     width: 30px;
+      height: 30px;
+      background: url(./brightness.png);
+      background-position: center;
+      background-size: cover;
+    }
+    .food-activ {
+      width: 100%;
+      height: 100%;
+      background-color: rgb(255, 106, 0);
+      color: white;
+    }
+    .pizza-activ {
+      width: 100%;
+      height: 100%;
+      background-color: transparent;
+      color: rgb(255, 106, 0);
+    }
+
+    .button-pizza {
+      width: 100%;
+      height: 100%;
+      background-color: rgb(255, 106, 0);
+      color: white;
+    }
+    .button-food {
+      width: 100%;
+      height: 100%;
+      background-color: transparent;
+      color: rgb(255, 106, 0);
+    }
+
+    .changepc {
+      width: 350px;
+      height: 540px;
+      background: url(./bigpizza.png);
+      border-radius: 20px;
+      background-position: center;
+      background-size: cover;
+    }
+  </style>
+  <body class="w-full h-[3640px] flex flex-col bg-gradient-to-r from-red-950 to-orange-950">
+    <header class="flex-[2.2] flex items-center justify-center">
+        <h-con class="w-[1300px] h-[650px] grid grid-cols-[2fr_1fr_1.8fr] grid-rows-[1fr_1fr_0.9fr_9fr]">
+            <home-con class="col-start-1 col-end-4 row-start-1 row-end-2 flex items-center justify-center gap-x-15">
+              <pizzashou class="w-[140px] text-3xl font-bold text-orange-500">pizzashou</pizzashou>
+              <con-texts class="w-[500px] h-[40px] flex items-center justify-center gap-x-20">
+                <p class="text-orange-500 text-xl">Home</p>
+                <p class="text-white text-xl">Menu</p>
+                <p class="text-white text-xl">Events</p>
+                <p class="text-white text-xl">About us</p>
+              </con-texts>
+              <div class="basket-con w-[110px] h-[40px] rounded-3xl bg-orange-500 flex items-center justify-center">
+                <div class="num-inp w-[50px] h-[40px] flex items-center justify-center text-white text-xl">0</div>
+                <div class="basket-img"></div>
+              </div>
+              <div class="dark-mode w-[110px] h-[40px] flex items-center justify-center rounded-3xl bg-orange-500">
+                <div class="img"></div>
+              </div>
+             <a href="../food-delivery/index.html"> <button-sign class="w-[160px] h-[40px] shadow-[0px_0px_15px_0] shadow-stone-500 rounded-3xl bg-orange-500 flex items-center justify-center text-white text-xl hover:bg-orange-600 cursor-pointer">Sign in</button-sign></a>
+            </home-con>
+            <info-pizza class="col-start-1 col-end-2 row-start-4 row-end-5 flex flex-col">
+                <fatest-delivery class="text-5xl w-[320px] text-white font-bold">The Fastest Pizza Delivery</fatest-delivery>
+                <info-pizza class="text-xl relative top-[15px] w-[430px] text-white">We will deliver juicy pizza for your family in 30 minutes, if the courier is late - pizza is free!</info-pizza>
+                <text class="text-xl relative top-[25px]  text-white">Cooking process:</text>
+                <image class="first-image w-[250px] relative top-[40px] h-[200px] shadow-[0px_0px_15px_0] shadow-stone-500 bg-red-900 bg-[url(691d72a9f0112f3371a21838d441c8b3e335c2c4.jpg)] bg-center bg-cover rounded-3xl bg-no-repeat"></image>
+                <buttons class="w-[350px] relative top-[60px] h-[50px]  border-2 border-orange-500 rounded-3xl flex">
+                   <a href="http://127.0.0.1:5500/pizza-shop/tailwand.html" class="w-[50%] h-[100%]"><div class="button-pizza rounded-3xl flex items-center justify-center text-xl">To Order Pizza</div></a> 
+                   <a href="http://127.0.0.1:5500/food-delivery/index.html" class="w-[50%] h-[100%]"><div class="button-food rounded-3xl flex items-center justify-center text-xl">Food-delivery</div></a>
+                </buttons>
+            </info-pizza>
+            <pictures class="col-start-3 col-end-4 row-start-3 row-end-5 flex justify-center">
+                <big-picture class="big-picture w-[350px] height-[400px] shadow-[0px_0px_15px_0] shadow-stone-500 bg-red-900 bg-[url(1f2e4a0e3e10f7fbbbd77a9d8682e9b424395b65.png)] flex-col bg-center bg-cover rounded-3xl flex bg-no-repeat" onmouseover="changepc()">
+                    <picture1 class="w-[150px] h-[150px] bg-[url(4c9b946b888ce5a0734933cd775e023d8825b0e4.png)] bg-center bg-no-repeat bg-cover relative left-[280px] top-[-80px]  rounded-3xl"></picture1>
+                    <picture2 class="w-[150px] h-[150px] bg-[url(45f4ff96c7a96ca03005d15d36b5675463b97dfe.png)] relative top-[270px] left-[-80px] rotate-[-20deg] bg-center bg-cover rounded-3xl bg-no-repeat"></picture2>
+                </big-picture>
+            </pictures>
+        </h-con>
+    </header>
+    <menu class="flex-[4] flex flex-col">
+      <name-texts class="flex-[1] flex flex-col">
+        <name-text class="flex-[1] flex justify-center items-top text-6xl text-white font-bold">Menu</name-text>
+        <info-buttons class="flex-[1.3] flex items-center justify-center gap-x-5">
+          <button-1 class="w-[220px] h-[50px] shadow-[0px_0px_15px_0] shadow-stone-500 rounded-3xl bg-orange-500 hover:bg-orange-600 cursor-pointer flex items-center justify-center text-xl text-white">Show All</button-1>
+          <button-2 class="w-[220px] h-[50px] shadow-[0px_0px_15px_0] shadow-stone-500 rounded-3xl bg-red-800 hover:bg-red-900 cursor-pointer flex items-center justify-center text-xl text-white">Meat</button-2>
+          <button-3 class="w-[220px] h-[50px] shadow-[0px_0px_15px_0] shadow-stone-500 rounded-3xl bg-red-800 hover:bg-red-900 cursor-pointer flex items-center justify-center text-xl text-white">Vegetarian</button-3>
+          <button-4 class="w-[220px] h-[50px] shadow-[0px_0px_15px_0] shadow-stone-500 rounded-3xl bg-red-800 hover:bg-red-900 cursor-pointer flex items-center justify-center text-xl text-white">Sea products</button-4>
+          <button-5 class="w-[220px] h-[50px] shadow-[0px_0px_15px_0] shadow-stone-500 rounded-3xl bg-red-800 hover:bg-red-900 cursor-pointer flex items-center justify-center text-xl text-white">Mushroom</button-5>
+        </info-buttons>
+      </name-texts>
+      <info-pictures class="flex-[5] grid grid-cols-[1fr_2fr_2fr_2fr_2fr_1fr] grid-rows-[7.4fr_0.6fr_4fr_0.6fr_7.4fr] gap-x-5">
+
+        <container-1 class="col-start-2 shadow-[0px_0px_15px_0] shadow-stone-500 col-end-3 row-start-1 row-end-2 bg-red-900 rounded-3xl flex items-center justify-center flex-col">
+          <pic class="w-[130px] h-[130px] bg-[url(8b5edd82f63e97bf6172479f7e201cc2f93d8923.png)] bg-center bg-cover bg-no-repeat relative top-[-40px]"></pic>
+          <name class="text-3xl text-white relative top-[-35px]">Italian</name>
+          <text class="text-s text-white text-center relative top-[-25px]">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</text>
+          <con-numbers class="w-[250px] h-[40px] flex items-center justify-center gap-x-12 relative top-[-20px]">
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">22</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl bg-orange-500 text-white text-m flex items-center justify-center">28</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">33</circle>
+          </con-numbers>
+          <button-ingrediants class="w-[200px] h-[40px] border-1 border-orange-500 text-s text-orange-500 flex items-center justify-center rounded-3xl relative top-[-15px]">+ Ingridients</button-ingrediants>
+          <con-icon class="w-[200px] h-[40px] flex items-center justify-center flex relative top-[-10px]">
+            <price class="flex-[1] text-xl text-white flex items-center justify-between ">8,35$ 
+              <div class="like"></div>
+            </price>
+            <icons class="flex-1 flex items-center justify-end gap-x-2">
+              <circle2 class="circle2 w-[25px] h-[25px] rounded-3xl border-1 border-stone-400 text-stone-400 text-s text-center">-</circle2>
+              <number class="jsnumber text-white text-xl">1</number>
+              <circle3 class="circle3 w-[25px] h-[25px] rounded-3xl bg-orange-500 text-white text-s text-center">+</circle2>
+            </icons>
+          </con-icon>
+          <button-order class="button-order1 shadow-[0px_0px_15px_0] shadow-stone-500 w-[200px] h-[40px] bg-orange-500 text-s text-white flex items-center justify-center rounded-3xl relative top-[-5px] hover:bg-orange-600 cursor-pointer">Order Now</button-order>
+        </container-1>
+
+        <container-2 class="col-start-3 shadow-[0px_0px_15px_0] shadow-stone-500 bg-red-900 col-end-4 row-start-1 row-end-2 rounded-3xl flex items-center justify-center flex-col">
+          <pic class="w-[130px] h-[130px] bg-[url(68b5294fb1c94c9056e736d433bb29c580027406.png)] bg-center bg-cover bg-no-repeat relative top-[-40px]"></pic>
+          <name class="text-3xl text-white relative top-[-35px]">Venecia</name>
+          <text class="text-s text-white text-center relative top-[-25px]">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</text>
+          <con-numbers class="w-[250px] h-[40px] flex items-center justify-center gap-x-12 relative top-[-20px]">
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">22</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl bg-orange-500 text-white text-m flex items-center justify-center">28</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">33</circle>
+          </con-numbers>
+          <button-ingrediants class="w-[200px] h-[40px] border-1 border-orange-500 text-s text-orange-500 flex items-center justify-center rounded-3xl relative top-[-15px]">+ Ingridients</button-ingrediants>
+          <con-icon class="w-[200px] h-[40px] flex items-center justify-center flex relative top-[-10px]">
+            <price class="flex-[1] text-xl text-white flex items-center justify-between ">8,35$ 
+              <div class="like2"></div>
+            </price>
+            <icons class="flex-1 flex items-center justify-end gap-x-2">
+              <circle2 class="circle4 w-[25px] h-[25px] rounded-3xl border-1 border-stone-400 text-stone-400 text-s text-center">-</circle2>
+              <number class="jsnumber2 text-white text-xl">1</number>
+              <circle3 class="circle5 w-[25px] h-[25px] rounded-3xl bg-orange-500 text-white text-s text-center">+</circle2>
+            </icons>
+          </con-icon>
+          <button-order class="button-order2 shadow-[0px_0px_15px_0] shadow-stone-500 w-[200px] h-[40px] bg-orange-500 text-s text-white flex items-center justify-center rounded-3xl relative top-[-5px] hover:bg-orange-600 cursor-pointer">Order Now</button-order>
+        </container-2>
+
+        <container-3 class="col-start-4 shadow-[0px_0px_15px_0] shadow-stone-500 bg-red-900 col-end-5 row-start-1 row-end-2 rounded-3xl flex items-center justify-center flex-col">
+          <pic class="w-[130px] h-[130px] bg-[url(a9484a92100e24eab573b388ce51f15d3790105f.png)] bg-center bg-cover bg-no-repeat relative top-[-40px]"></pic>
+          <name class="text-3xl text-white relative top-[-35px]">Meat</name>
+          <text class="text-s text-white text-center relative top-[-25px]">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</text>
+          <con-numbers class="w-[250px] h-[40px] flex items-center justify-center gap-x-12 relative top-[-20px]">
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">22</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl bg-orange-500 text-white text-m flex items-center justify-center">28</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">33</circle>
+          </con-numbers>
+          <button-ingrediants class="w-[200px] h-[40px] border-1 border-orange-500 text-s text-orange-500 flex items-center justify-center rounded-3xl relative top-[-15px]">+ Ingridients</button-ingrediants>
+          <con-icon class="w-[200px] h-[40px] flex items-center justify-center flex relative top-[-10px]">
+            <price class="flex-[1] text-xl text-white flex items-center justify-between ">8,35$ 
+              <div class="like3"></div>
+            </price>
+            <icons class="flex-1 flex items-center justify-end gap-x-2">
+              <circle2 class="circle6 w-[25px] h-[25px] rounded-3xl border-1 border-stone-400 text-stone-400 text-s text-center">-</circle2>
+              <number class="jsnumber3 text-white text-xl">1</number>
+              <circle3 class="circle7 w-[25px] h-[25px] rounded-3xl bg-orange-500 text-white text-s text-center">+</circle2>
+            </icons>
+          </con-icon>
+          <button-order class="button-order3 shadow-[0px_0px_15px_0] shadow-stone-500 w-[200px] h-[40px] bg-orange-500 text-s text-white flex items-center justify-center rounded-3xl relative top-[-5px] hover:bg-orange-600 cursor-pointer">Order Now</button-order>
+        </container-3>
+
+        <container-4 class="col-start-5 shadow-[0px_0px_15px_0] shadow-stone-500 bg-red-900 col-end-6 row-start-1 row-end-2 rounded-3xl flex items-center justify-center flex-col">
+          <pic class="w-[130px] h-[130px] bg-[url(7b61ca8b3188981945a28e10c42c3dcef9a57446.png)] bg-center bg-cover bg-no-repeat relative top-[-40px]"></pic>
+          <name class="text-3xl text-white relative top-[-35px]">Cheese</name>
+          <text class="text-s text-white text-center relative top-[-25px]">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</text>
+          <con-numbers class="w-[250px] h-[40px] flex items-center justify-center gap-x-12 relative top-[-20px]">
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">22</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl bg-orange-500 text-white text-m flex items-center justify-center">28</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">33</circle>
+          </con-numbers>
+          <button-ingrediants class="w-[200px] h-[40px] border-1 border-orange-500 text-s text-orange-500 flex items-center justify-center rounded-3xl relative top-[-15px]">+ Ingridients</button-ingrediants>
+          <con-icon class="w-[200px] h-[40px] flex items-center justify-center flex relative top-[-10px]">
+            <price class="flex-[1] text-xl text-white flex items-center justify-between ">8,35$ 
+              <div class="like4"></div>
+            </price>
+            <icons class="flex-1 flex items-center justify-end gap-x-2">
+              <circle2 class="circle8 w-[25px] h-[25px] rounded-3xl border-1 border-stone-400 text-stone-400 text-s text-center">-</circle2>
+              <number class="jsnumber4 text-white text-xl">1</number>
+              <circle3 class="circle9 w-[25px] h-[25px] rounded-3xl bg-orange-500 text-white text-s text-center">+</circle2>
+            </icons>
+          </con-icon>
+          <button-order class="button-order4 shadow-[0px_0px_15px_0] shadow-stone-500 w-[200px] h-[40px] bg-orange-500 text-s text-white flex items-center justify-center rounded-3xl relative top-[-5px] hover:bg-orange-600 cursor-pointer">Order Now</button-order>
+        </container-4>
+
+        <info-pic class="information-picture col-start-2  shadow-[0px_0px_15px_0] shadow-stone-500 col-end-6 row-start-3 row-end-4 rounded-3xl flex items-center justify-between text-white text-5xl">
+         <div class="btn-left w-[50px] h-[50px] rounded-3xl bg-gray-300 flex items-center justify-center flex-col"> 
+          <div class="w-[15px] h-[5px] bg-zinc-950 rotate-[135deg] relative top-[-1.5px]"></div>
+          <div class="w-[15px] h-[5px] bg-zinc-950 rotate-[45deg] relative top-[1.5px]"></div>
+         </div>
+          MOST POPULAR PIZZA
+          <div class=" btn-right w-[50px] h-[50px] rounded-3xl bg-gray-300 flex items-center justify-center flex-col"> 
+            <div class="w-[15px] h-[5px] bg-zinc-950 rotate-[45deg] relative top-[-1.5px]"></div>
+            <div class="w-[15px] h-[5px] bg-zinc-950 rotate-[-45deg] relative top-[1.5px]"></div>
+           </div>
+        </info-pic>
+
+        <sec-container-1 class="col-start-2 shadow-[0px_0px_15px_0] shadow-stone-500 bg-red-900 col-end-3 row-start-5 row-end-6 rounded-3xl flex items-center justify-center flex-col">
+          <pic class="w-[130px] h-[130px] bg-[url(f3b5716e47ec36742192f7a4aca61f8ee22dfa3f.png)] bg-center bg-cover bg-no-repeat relative top-[-40px]"></pic>
+          <name class="text-3xl text-white relative top-[-35px]">Argentina</name>
+          <text class="text-s text-white text-center relative top-[-25px]">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</text>
+          <con-numbers class="w-[250px] h-[40px] flex items-center justify-center gap-x-12 relative top-[-20px]">
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">22</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl bg-orange-500 text-white text-m flex items-center justify-center">28</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">33</circle>
+          </con-numbers>
+          <button-ingrediants class="w-[200px] h-[40px] border-1 border-orange-500 text-s text-orange-500 flex items-center justify-center rounded-3xl relative top-[-15px]">+ Ingridients</button-ingrediants>
+          <con-icon class="w-[200px] h-[40px] flex items-center justify-center flex relative top-[-10px]">
+            <price class="flex-[1] text-xl text-white flex items-center justify-between ">8,35$ 
+              <div class="like5"></div>
+            </price>
+            <icons class="flex-1 flex items-center justify-end gap-x-2">
+              <circle2 class="circle10 w-[25px] h-[25px] rounded-3xl border-1 border-stone-400 text-stone-400 text-s text-center">-</circle2>
+              <number class="jsnumber5 text-white text-xl">1</number>
+              <circle3 class="circle11 w-[25px] h-[25px] rounded-3xl bg-orange-500 text-white text-s text-center">+</circle2>
+            </icons>
+          </con-icon>
+          <button-order class="button-order5 shadow-[0px_0px_15px_0] shadow-stone-500 w-[200px] h-[40px] bg-orange-500 text-s text-white flex items-center justify-center rounded-3xl relative top-[-5px] hover:bg-orange-600 cursor-pointer">Order Now</button-order>
+        </sec-container-1>
+
+        <sec-container-2 class="col-start-3 shadow-[0px_0px_15px_0] shadow-stone-500 bg-red-900 col-end-4 row-start-5 row-end-6 rounded-3xl flex items-center justify-center flex-col">
+          <pic class="w-[130px] h-[130px] bg-[url(d8efde3b343b116aa3c770c73e0814bccc0c6c56.png)] bg-center bg-cover bg-no-repeat relative top-[-40px]"></pic>
+          <name class="text-3xl text-white relative top-[-35px]">Gribnaya</name>
+          <text class="text-s text-white text-center relative top-[-25px]">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</text>
+          <con-numbers class="w-[250px] h-[40px] flex items-center justify-center gap-x-12 relative top-[-20px]">
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">22</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl bg-orange-500 text-white text-m flex items-center justify-center">28</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">33</circle>
+          </con-numbers>
+          <button-ingrediants class="w-[200px] h-[40px] border-1 border-orange-500 text-s text-orange-500 flex items-center justify-center rounded-3xl relative top-[-15px]">+ Ingridients</button-ingrediants>
+          <con-icon class="w-[200px] h-[40px] flex items-center justify-center flex relative top-[-10px]">
+            <price class="flex-[1] text-xl text-white flex items-center justify-between ">8,35$ 
+              <div class="like6"></div>
+            </price>
+            <icons class="flex-1 flex items-center justify-end gap-x-2">
+              <circle2 class="circle12 w-[25px] h-[25px] rounded-3xl border-1 border-stone-400 text-stone-400 text-s text-center">-</circle2>
+              <number class="jsnumber6 text-white text-xl">1</number>
+              <circle3 class="circle13 w-[25px] h-[25px] rounded-3xl bg-orange-500 text-white text-s text-center">+</circle2>
+            </icons>
+          </con-icon>
+          <button-order class="button-order6 shadow-[0px_0px_15px_0] shadow-stone-500 w-[200px] h-[40px] bg-orange-500 text-s text-white flex items-center justify-center rounded-3xl relative top-[-5px] hover:bg-orange-600 cursor-pointer">Order Now</button-order>
+        </sec-container-2>
+
+        <sec-container-3 class="col-start-4 shadow-[0px_0px_15px_0] shadow-stone-500 bg-red-900 col-end-5 row-start-5 row-end-6 rounded-3xl flex items-center justify-center flex-col">
+          <pic class="w-[130px] h-[130px] bg-[url(df8c6e61e9c6393763188505314caae856377deb.png)] bg-center bg-cover bg-no-repeat relative top-[-40px]"></pic>
+          <name class="text-3xl text-white relative top-[-35px]">Tomato</name>
+          <text class="text-s text-white text-center relative top-[-25px]">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</text>
+          <con-numbers class="w-[250px] h-[40px] flex items-center justify-center gap-x-12 relative top-[-20px]">
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">22</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl bg-orange-500 text-white text-m flex items-center justify-center">28</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">33</circle>
+          </con-numbers>
+          <button-ingrediants class="w-[200px] h-[40px] border-1 border-orange-500 text-s text-orange-500 flex items-center justify-center rounded-3xl relative top-[-15px]">+ Ingridients</button-ingrediants>
+          <con-icon class="w-[200px] h-[40px] flex items-center justify-center flex relative top-[-10px]">
+            <price class="flex-[1] text-xl text-white flex items-center justify-between ">8,35$ 
+              <div class="like7"></div>
+            </price>
+            <icons class="flex-1 flex items-center justify-end gap-x-2">
+              <circle2 class="circle14 w-[25px] h-[25px] rounded-3xl border-1 border-stone-400 text-stone-400 text-s text-center">-</circle2>
+              <number class="jsnumber7 text-white text-xl">1</number>
+              <circle3 class="circle15 w-[25px] h-[25px] rounded-3xl bg-orange-500 text-white text-s text-center">+</circle2>
+            </icons>
+          </con-icon>
+          <button-order class="button-order7 shadow-[0px_0px_15px_0] shadow-stone-500 w-[200px] h-[40px] bg-orange-500 text-s text-white flex items-center justify-center rounded-3xl relative top-[-5px] hover:bg-orange-600 cursor-pointer">Order Now</button-order>
+        </sec-container-3>
+
+        <sec-container-4 class="col-start-5 shadow-[0px_0px_15px_0] shadow-stone-500 bg-red-900 col-end-6 row-start-5 row-end-6 rounded-3xl flex items-center justify-center flex-col">
+          <pic class="w-[130px] h-[130px] bg-[url(7dba29fc940fa462d63aafc07dcb213fa407b624.png)] bg-center bg-cover bg-no-repeat relative top-[-40px]"></pic>
+          <name class="text-3xl text-white relative top-[-35px]">Italian x2</name>
+          <text class="text-s text-white text-center relative top-[-25px]">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</text>
+          <con-numbers class="w-[250px] h-[40px] flex items-center justify-center gap-x-12 relative top-[-20px]">
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">22</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl bg-orange-500 text-white text-m flex items-center justify-center">28</circle>
+            <circle class="w-[35px] h-[35px] rounded-3xl border-1 border-stone-400 text-stone-400 text-m flex items-center justify-center">33</circle>
+          </con-numbers>
+          <button-ingrediants class="w-[200px] h-[40px] border-1 border-orange-500 text-s text-orange-500 flex items-center justify-center rounded-3xl relative top-[-15px]">+ Ingridients</button-ingrediants>
+          <con-icon class="w-[200px] h-[40px] flex items-center justify-center flex relative top-[-10px]">
+            <price class="flex-[1] text-xl text-white flex items-center justify-between ">8,35$ 
+              <div class="like8"></div>
+            </price>
+            <icons class="flex-1 flex items-center justify-end gap-x-2">
+              <circle2 class="circle16 w-[25px] h-[25px] rounded-3xl border-1 border-stone-400 text-stone-400 text-s text-center">-</circle2>
+              <number class="jsnumber8 text-white text-xl">1</number>
+              <circle3 class="circle17 w-[25px] h-[25px] rounded-3xl bg-orange-500 text-white text-s text-center">+</circle2>
+            </icons>
+          </con-icon>
+          <button-order class="button-order8 shadow-[0px_0px_15px_0] shadow-stone-500 w-[200px] h-[40px] bg-orange-500 text-s text-white flex items-center justify-center rounded-3xl relative top-[-5px] hover:bg-orange-600 cursor-pointer">Order Now</button-order>
+        </sec-container-4>
+
+      </info-pictures>
+    </menu>
+    <events class="flex-[2.1] flex items-center justify-center">
+      <overall-con class="w-[1200px] gap-y-5 h-[650px] flex flex-col">
+        <floor-1 class="flex-[1] flex flex-row gap-x-5">
+          <pic1 class="picture-1 shadow-[0px_0px_15px_0] shadow-stone-500 flex-[1] bg-[url(78eaae5196aff0bbb0c742377c8372e51063feb1.jpg)] gap-y-5 bg-center bg-cover bg-no-repeat flex items-start justify-end flex-col pl-[20px] pb-[20px] rounded-3xl">
+
+            <div class="w-[200px] text-3xl text-white">HOW WE COOKING</div>
+            <button-more class="shadow-[0px_0px_15px_0] hover:bg-orange-600 cursor-pointer shadow-stone-500 w-[250px] h-[35px] bg-orange-500 rounded-3xl text-xl flex items-center justify-center text-white">More</button-more>
+
+          </pic1>
+          <pic2 class="picture-2 shadow-[0px_0px_15px_0] shadow-stone-500 shadow-[0px_0px_15px_0] shadow-stone-500 flex-[1] bg-[url(cc76acaf7eb6c19d1f093992afbf09b2119fb854.jpg)] gap-y-14 bg-center bg-cover bg-no-repeat rounded-3xl flex items-start justify-end flex-col pb-[20px] pl-[20px]">
+             <div class="w-[200px] text-3xl text-white">OUR BLOG</div>
+            <button-more class="shadow-[0px_0px_15px_0] hover:bg-orange-600 cursor-pointer shadow-stone-500 w-[250px] h-[35px] bg-orange-500 rounded-3xl text-xl flex items-center justify-center text-white">More</button-more>
+          </pic2>
+          <info-events class="flex-[1.4] flex items-end justify-end flex-col gap-y-3">
+            <p class="text-5xl text-white font-bold">Events</p>
+            <text class="w-[360px] text-s text-white text-end">There are regular events in our pizzeria that will allow you to eat delicious food for a lower price!</text>
+          </info-events>
+        </floor-1>
+        <floor-2 class="flex-[1] flex flex-row gap-x-5 ">
+          <pic3 class="picture-3 shadow-[0px_0px_15px_0] shadow-stone-500 flex-[1] bg-[url(ecb4e972ca0fb099dbe3402a8ba0fc6f825145b6.jpg)] bg-center bg-cover bg-no-repeat gap-y-5 flex items-start justify-end flex-col pb-[20px] pl-[20px] rounded-3xl">
+            <div class="w-[200px] text-3xl text-white">TWO PIZZA FOR 1 PRICE</div>
+            <button-more class="shadow-[0px_0px_15px_0] hover:bg-orange-600 cursor-pointer shadow-stone-500 w-[250px] h-[35px] bg-orange-500 rounded-3xl text-xl flex items-center justify-center text-white">More</button-more>
+          </pic3>
+          <pic4 class="picture-4 shadow-[0px_0px_15px_0] shadow-stone-500 flex-[1.3] bg-[url(7380f5c697c38a3e3e58ee3330fcaf6ee99af4dd.jpg)] bg-center bg-cover bg-no-repeat gap-y-5 flex items-start justify-end flex-col pb-[20px] pl-[20px] rounded-3xl">
+            <div class=" w-[200px] text-3xl text-white">KITCHEN TOUR</div>
+            <button-more class="shadow-[0px_0px_15px_0] hover:bg-orange-600 cursor-pointer shadow-stone-500 w-[250px] h-[35px] bg-orange-500 rounded-3xl text-xl flex items-center justify-center text-white">More</button-more>
+          </pic4>
+        </floor-2>
+        <floor-3 class="flex-[1] flex flex-row gap-x-5">
+          <pic5 class="picture-5 shadow-[0px_0px_15px_0] shadow-stone-500 flex-[1] gap-y-5 flex items-start justify-end flex-col pb-[20px] pl-[20px] rounded-3xl">
+            <div class=" w-[200px] text-3xl text-white">FREE COFFEE FOR 3 PIZZA</div>
+            <button-more class="shadow-[0px_0px_15px_0] hover:bg-orange-600 cursor-pointer shadow-stone-500 w-[250px] h-[35px] bg-orange-500 rounded-3xl text-xl flex items-center justify-center text-white">More</button-more>
+          </pic5>
+          <pic6 class="picture-6 shadow-[0px_0px_15px_0] shadow-stone-500 flex-[1] gap-y-5 flex items-start justify-end flex-col pb-[20px] pl-[20px] rounded-3xl">
+            <div class=" w-[200px] text-3xl text-white">OUR INSTAGRAM</div>
+            <button-more class="shadow-[0px_0px_15px_0] hover:bg-orange-600 cursor-pointer shadow-stone-500 w-[250px] h-[35px] bg-orange-500 rounded-3xl text-xl flex items-center justify-center text-white">More</button-more>
+          </pic6>
+          <pic7 class="picture-7 shadow-[0px_0px_15px_0] shadow-stone-500 flex-[1] gap-y-5 flex items-start justify-end flex-col pb-[20px] pl-[20px] rounded-3xl">
+            <div class=" w-[200px] text-3xl text-white">WHERE ARE YOU CHOOSE US?</div>
+            <button-more class="shadow-[0px_0px_15px_0] hover:bg-orange-600 cursor-pointer shadow-stone-500 w-[250px] h-[35px] bg-orange-500 rounded-3xl text-xl flex items-center justify-center text-white">More</button-more>
+          </pic7>
+        </floor-3>
+      </overall-con>
+    </events>
+    <about class="flex-[1.8] grid grid-cols-[1fr_3fr_2.1fr_3fr_1fr] grid-rows-[0.5fr_0.8fr_1.4fr_2fr_1.5fr_0.6fr]">
+      <name-passage class="col-start-2 col-end-3 row-start-2 row-end-3 text-5xl text-white text-start font-bold">About us</name-passage>
+      <big-text1 class="col-start-2 col-end-3 row-start-3 row-end-4 text-[19px] text-white">
+        In just a couple of years, we have opened 6 outlets in different cities: Kazan, Chelyabinsk, Ufa, 
+        Samara, Izhevsk, and in the future we plan to develop the network in other major cities of Russia.
+      </big-text1>
+      <con-pizza class="col-start-2 col-end-3 row-start-4 row-end-5 flex items-center justify-center gap-x-5">
+        <pizza-1 class="pizza1 w-[130px] h-[130px] rounded-[50%] flex">
+          <div class="pizza-4 w-[130px] h-[130px] rounded-[50%] bg-[url(d8efde3b343b116aa3c770c73e0814bccc0c6c56.png)] bg-center bg-cover bg-no-repeat relative left-[65px] top-[-30px]"></div>
+        </pizza-1>
+        <pizza-2 class="pizza2 w-[130px] h-[130px] rounded-[50%]"></pizza-2>
+        <pizza-3 class="pizza3 w-[130px] h-[130px] rounded-[50%]">
+          <div class="pizza-5 w-[130px] h-[130px] rounded-[50%] bg-[url(7b61ca8b3188981945a28e10c42c3dcef9a57446.png)] bg-center bg-cover bg-no-repeat relative left-[-65px] top-[-30px]"></div>
+        </pizza-3>
+      </con-pizza>
+      <big-text2 class="col-start-2 col-end-3 row-start-5 row-end-6 text-[19px] text-white">
+        The kitchen of each point is at least: 400-500 sq. m. meters, hundreds of employees, smoothly performing work in order to receive / prepare /
+         form / deliver customer orders on time.</big-text2>
+      <big-image class="col-start-4 col-end-5 row-start-2 row-end-6 rounded-3xl shadow-[0px_0px_15px_0] shadow-stone-500 bg-[url(0d870ce523b504fe1aaa7ddadc60b8587c89c936.jpg)] bg-center bg-cover bg-no-repeat flex ">
+        <picture1 class="w-[150px] h-[150px] bg-[url(4c9b946b888ce5a0734933cd775e023d8825b0e4.png)] bg-center bg-no-repeat bg-cover relative left-[360px] top-[-80px]  rounded-3xl"></picture1>
+        <picture2 class="w-[150px] h-[150px] bg-[url(45f4ff96c7a96ca03005d15d36b5675463b97dfe.png)] relative top-[400px] left-[-230px] rotate-[-20deg] bg-center bg-cover rounded-3xl bg-no-repeat"></picture2>
+                </big-picture>
+      </big-image>
+    </about>
+    
+    <footer class="flex-[1] shadow-[0px_0px_15px_0] shadow-stone-500 grid grid-cols-[1.3fr_1.3fr_0.5fr_1.6fr_0.7fr_1.7fr_0.5fr_1.6fr_0.5fr_1.6fr_3.1fr] grid-rows-[1fr_1fr_2fr_1.6fr]">
+       <name-tex class="col-start-2 col-end-3 row-start-2 row-end-3 text-2xl text-orange-500 font-bold">pizzashop</name-tex>
+       <home class="col-start-4 col-end-5 row-start-2 row-end-4 text-white text-m flex flex-col">
+        <p class="text-2xl ">Home</p>
+        <p class="pt-[10px]">To Order</p>
+        <p>About us</p>
+        <p>Events</p>
+        <p>Menu</p>
+       </home>
+       <events class="col-start-6 col-end-7 row-start-2 row-end-4 text-white text-m flex flex-col">
+        <p class="text-2xl ">Events</p>
+        <p class="pt-[10px]">3 PIZZA 1 FREE COFFEE</p>
+        <p>2 Pizza for 1 price </p>
+        <p>Kitchen Tour</p>
+       </events>
+        
+       <menu class="col-start-8 col-end-9 row-start-2 row-end-4 text-white text-m flex flex-col">
+         <p class="text-2xl ">Menu</p>
+        <p class="pt-[10px]">Show All</p>
+        <p>Sea Products</p>
+        <p>Vegan</p>
+        <p>Meat</p>
+       </menu>
+       <about class="col-start-10 col-end-11 row-start-2 row-end-4 text-white text-m flex flex-col">
+         <p class="text-2xl ">About us</p>
+        <p class="pt-[10px]">Our History</p>
+        <p>Why We?</p>
+       </about>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
